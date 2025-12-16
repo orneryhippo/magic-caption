@@ -1,0 +1,5 @@
+{
+  "name": "MemeGen AI",
+  "description": "An AI-powered meme generator with Magic Captions, Nano Banana image editing, and deep image analysis.",
+  "requestFramePermissions": []
+}
